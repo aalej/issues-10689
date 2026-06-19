@@ -40,6 +40,9 @@ Error: There are errors in your schema and connector files:
 example/mutations.gql:10: Cannot query field "_execute" on type "Mutation".
 ```
 
+An error is also thrown when running the mutation against the emulator(15.22.0)
+<img src="./images/firebase-tools_15.22.0-err.png">
+
 ## Notes
 
 Not reproducible on firebase-tools v15.21.0
@@ -54,3 +57,6 @@ Generated sources: esm/package.json [17B] index.cjs.js [2765B] package.json [615
 I0620 00:51:12.765849   63856 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
 ✔  dataconnect: Successfully Generated SDKs for services: test-dc-2
 ```
+
+An error is also thrown when running the mutation against the emulator(15.22.0)
+<img src="./images/firebase-tools_15.21.0-err.png">
