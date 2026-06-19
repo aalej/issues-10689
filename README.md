@@ -59,4 +59,4 @@ I0620 00:51:12.765849   63856 installsdk.go:55] Package @dataconnect/generated i
 ```
 
 An error is also thrown when running the mutation against the emulator(15.22.0)
-<img src="./images/firebase-tools_15.21.0-err.png">
+<img src="./images/firebase-tools_15.21.0-ok.png">
